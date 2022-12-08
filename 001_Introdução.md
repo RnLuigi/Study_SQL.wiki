@@ -1,3 +1,21 @@
 ## A história dos bancos de dados
 
-Todos sabemos que os dados/informações foram armazenados durante décadas dentro de bibliotecas, salas de registros, pastas físicas, fichas em papel, enfim, armazenados de maneira impressa para consultas posteriores.
+Todos sabemos que os dados/informações foram armazenados durante décadas dentro de bibliotecas, salas de registros, pastas físicas, fichas em papel, enfim, armazenados de maneira impressa para **consultas** posteriores.
+<br>
+<br>
+Com décadas de informações geradas, é claro que esse volume todo trazia uma série de desafios em sua manipulação e organização.
+<br>
+<br>
+A partir dos anos 60, os computadores passaram a ser um recurso importante dentro das empresas, e junto com eles, veio a possibilidade de armazenar informações em **formato digital** (deixando de ser exclusivamente impresso).
+<br>
+<br>
+Após alguma evolução nos modelos de bancos de dados, no início dos anos 70, Edgar Frank propõe o **modelo de dados relacional**, um marco na forma de pensar em banco de dados.
+<br>
+<br>
+Ainda na década de 70, foram desenvolvidos dois protótipos de sistema relacional.
+1. Ingres, desenvolvido pela UCB.
+2. System R, desenvolvido pela IBM.
+
+Foi nesse período que também foi criado o termo **Sistema de Gerenciamento de Banco de Dados** (SGBDR, ou RDBMS em inglês).
+
+## Banco de Dados Relacional
