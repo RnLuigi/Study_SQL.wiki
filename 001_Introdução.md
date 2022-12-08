@@ -19,3 +19,5 @@ Ainda na década de 70, foram desenvolvidos dois protótipos de sistema relacion
 Foi nesse período que também foi criado o termo **Sistema de Gerenciamento de Banco de Dados** (SGBDR, ou RDBMS em inglês).
 
 ## Banco de Dados Relacional
+
+Um BANCO DE DADOS RELACIONAL é um conjunto de tabelas que armazenam informações sobre algum negócio. Essas tabelas se relacionam por meio de colunas em comum, conhecidas como chaves.
