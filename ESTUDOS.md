@@ -25,3 +25,18 @@ GRANT DBA TO (NOME DE USUARIO)
 
 https://www.youtube.com/watch?v=t7gyZHGpFFw
 
+---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
