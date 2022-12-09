@@ -21,3 +21,9 @@ Foi nesse período que também foi criado o termo **Sistema de Gerenciamento de 
 ## Banco de Dados Relacional
 
 Um BANCO DE DADOS RELACIONAL é um conjunto de tabelas que armazenam informações sobre algum negócio. Essas tabelas se relacionam por meio de colunas em comum, conhecidas como chaves.
+
+<div align="center">
+<img src="https://user-images.githubusercontent.com/114597240/206604545-bdd3a6d3-96f6-431c-b638-aedd3ef7a1d9.PNG" width="700px" />
+</div>
+
+
