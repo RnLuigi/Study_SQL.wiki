@@ -26,4 +26,14 @@ Um BANCO DE DADOS RELACIONAL é um conjunto de tabelas que armazenam informaçõ
 <img src="https://user-images.githubusercontent.com/114597240/206604545-bdd3a6d3-96f6-431c-b638-aedd3ef7a1d9.PNG" width="700px" />
 </div>
 
+Por meio da coluna **DEPARTMENT_ID** é possível estabelecer uma relação entre as tabelas. Repare que o Steven, de EMPLOYEE_ID igual a 100 da tabela FUNCIONÁRIOS é do **departamento 90**. Mas qual é o departamento 90?
+
+O departamento 90 é o Executive, que podemos verificar na tabela **DEPARTAMENTOS**.
+
+<div align="center">
+<img src="https://user-images.githubusercontent.com/114597240/206605979-f2d76c89-31d0-4e7f-bb3a-b88f51c22483.PNG" width="700px" />
+</div>
+
+
+
 
