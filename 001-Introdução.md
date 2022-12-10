@@ -62,4 +62,13 @@ Nome dado à coluna que irá se relacionar com a chave primária de uma outra ta
 <img src="https://user-images.githubusercontent.com/114597240/206607415-c347b2aa-94f6-4d59-a017-722893577b79.PNG" width="500px" />
 </div>
 
+## A história da Linguagem SQL
 
+Agora, voltando aos dois protótipos de sistema  relacional mencionados anteriormente:
+
+1. **Ingres**, desenvolvido pela UCB.
+2. **System R**, desenvolvido pela IBM.
+
+Cada um desses protótipo usava linguagens para consultas aos banco de dados. Respectivamente, as linguagens QUEL e SEQUEL. Mas, com a popularização dos modelos de banco de dados relacionais e o surgimento de SGBDRs, viu-se a necessidade de se criar um padrão para a linguagem de banco de dados relacionais.
+
+Foi aí que, na década de 1980, a linguagem foi padronizada pela American National Standards Institute (ANSI), sendo criado o **SQL** (Structured Query Language ou, Linguagem de Consulta Estruturada).
